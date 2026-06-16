@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Site Materials Dashboard</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    margin:0;
+    padding:20px;
+    overflow-x:hidden;
+}
+
+/* floating background icons */
+.bg-icon{
+    position:fixed;
+    font-size:28px;
+    opacity:0.08;
+    animation:float 18s linear infinite;
+    pointer-events:none;
+}
+
+.bg1{ top:10%; left:5%; animation-duration:22s;}
+.bg2{ top:30%; left:80%; animation-duration:26s;}
+.bg3{ top:70%; left:15%; animation-duration:20s;}
+.bg4{ top:50%; left:60%; animation-duration:24s;}
+
+@keyframes float{
+    0%{ transform:translateY(0px) rotate(0deg);}
+    50%{ transform:translateY(-40px) rotate(10deg);}
+    100%{ transform:translateY(0px) rotate(0deg);}
+}
+
+/* header */
+.company{
+    text-align:center;
+    font-size:20px;
+    font-weight:700;
+    color:#0b1f3a; /* navy blue */
+    margin-top:10px;
+    letter-spacing:1px;
+}
+
+h1{
+    text-align:center;
+    color:#b08d2a; /* gold/bronze */
+    margin-top:6px;
+    margin-bottom:25px;
+    letter-spacing:1px;
+    font-weight:600;
+}
+
+.container{
+    max-width:600px;
+    margin:auto;
+}
+
+.card{
+    display:block;
+    text-decoration:none;
+    background:white;
+    padding:20px;
+    margin:15px 0;
+    border-radius:14px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+    color:#333;
+    transition:0.25s;
+    position:relative;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 6px 16px rgba(0,0,0,0.12);
+}
+
+.icon{
+    font-size:30px;
+}
+
+.title{
+    font-size:18px;
+    font-weight:600;
+    margin-top:8px;
+    letter-spacing:0.5px;
+}
+
+.desc{
+    color:#666;
+    margin-top:5px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- floating background icons -->
+<div class="bg-icon bg1">🧱</div>
+<div class="bg-icon bg2">🏗️</div>
+<div class="bg-icon bg3">🪨</div>
+<div class="bg-icon bg4">🧱</div>
+
+<div class="company">Howard Construction Co. LTD</div>
+<h1>Site Materials Dashboard</h1>
+
+<div class="container">
+
+<a class="card" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQlaXMz2bFHGS7VwsE6-zKoDwluD48MSh6P3KZ6TbCd2CjgbbuB6WNiCCt6AAp_TfuIGUSEP6ltsEkq/pubhtml">
+<div class="icon">📦</div>
+<div class="title">Deliveries</div>
+<div class="desc">View and update delivered materials.</div>
+</a>
+
+<a class="card" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQNf5kD6NaQXq_p9qXjmd7H6qcEqQ_zdLRzTQL7zA63efTUZJG71vK5JR4jP7regxSIVBj_HDGbCqcX/pubhtml">
+<div class="icon">🔨</div>
+<div class="title">Material Usage</div>
+<div class="desc">Record and monitor material consumption.</div>
+</a>
+
+<a class="card" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQ4K42vTUUUfV2Y5aUSYHU_dfQM7nxnyqInhzt8WJPFeTPwXYRST6Jxe5hOnnK53j8VRi0FLA08ASD6/pubhtml">
+<div class="icon">🏗️</div>
+<div class="title">Cement Usage</div>
+<div class="desc">Track cement usage by floor and activity.</div>
+</a>
+
+<a class="card" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vS3vf_jpsRvYBkg7YE-Ik2a6RMCRbVYQI2rlnK7v5rbK6_yDPxutBNWc-16zmGXRwX5nSt-WOBOCiuo/pubhtml">
+<div class="icon">🛠️</div>
+<div class="title">Tools On Site</div>
+<div class="desc">View and manage site tools and equipment.</div>
+</a>
+
+</div>
+
+</body>
+</html>
